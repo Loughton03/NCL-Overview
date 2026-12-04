@@ -1,1 +1,5 @@
 # NCL-Overview
+
+The National Cyber League (NCL) is a biannual, collegiate-level capture-the-flag competition where students solve hands-on cybersecurity challenges that mirror real-world work. The competition runs on Cyber Skyline, a cloud platform that grades practical work, such as breaking into servers or digging through forensic evidence, in place of multiple-choice answers. Challenges span nine categories: Open Source Intelligence, Cryptography, Password Cracking, Log Analysis, Network Traffic Analysis, Forensics, Scanning and Reconnaissance, Web Application Exploitation, and Enumeration and Exploitation. Each season includes a Gymnasium for guided practice, a Practice Game, an Individual Game where players compete alone, and a Team Game where groups work together to solve harder challenges. Players earn points for correct flags, with accuracy tracked alongside score, and receive a scouting report afterward that summarizes their performance in each category.
+
+<h3><a href="https://drive.google.com/file/d/1YbSqxnukBpzEcXzapAYfb18B9nkaOWAx/view?usp=sharing">NCL Score Report</a></h3><br>
